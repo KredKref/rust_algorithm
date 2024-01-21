@@ -4,12 +4,16 @@
  
  mod algo01_arr;
  mod algo02_linkedlist;
+ mod algo03_stack;
 fn main() {
     // 数组
     // println!("---------------------------数组---------------------------");
     // algo01_arr::hello_arr();
     //链表
-    println!("---------------------------链表---------------------------");
-    algo02_linkedlist::hello_linkedlist();
+    // println!("---------------------------链表---------------------------");
+    // algo02_linkedlist::hello_linkedlist();
+
+    println!("---------------------------栈---------------------------");
+    algo03_stack::hello_stack();
     
 }

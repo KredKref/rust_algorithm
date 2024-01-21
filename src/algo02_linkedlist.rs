@@ -49,7 +49,7 @@ pub struct LinkedList<T: Display> {
     size: usize,
 }
 
-//销毁链表，手动解开节点间的循环引用，是否节点内存
+//销毁链表，手动解开节点间的循环引用，释放节点内存
 impl<D: Display> Drop for LinkedList<D> {
     ///@Author: DengLibin
     ///@Date: Create in 2024-01-21 18:37:17
