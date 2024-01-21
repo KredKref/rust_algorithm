@@ -1,0 +1,14 @@
+ //!@Author: DengLibin
+ //!@Date: Create in 2024-01-21 10:58:22
+ //!@Description: 
+ 
+ mod algo01_arr;
+ mod algo02_linkedlist;
+fn main() {
+    // 数组
+    // println!("---------------------------数组---------------------------");
+    // algo01_arr::hello_arr();
+    //链表
+    println!("---------------------------链表---------------------------");
+    algo02_linkedlist::hello_linkedlist();
+}
